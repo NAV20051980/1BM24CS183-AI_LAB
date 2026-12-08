@@ -1,0 +1,2 @@
+{'American(Robert)', 'Weapon(T1)', 'Missile(T1)', 'Sells(Robert,T1,A)', 'Hostile(A)', 'Enemy(A,America)', 'Owns(A,T1)', 'Criminal(Robert)'}
+Robert is criminal: True

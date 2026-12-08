@@ -1,0 +1,1302 @@
+Initial State: [7, 8, 2, 2, 5, 1, 6, 4]
+Initial Cost: 4
+
+Iteration: 1
+Current Cost: 4
+Next Cost: 3
+Temperature: 10
+
+Iteration: 2
+Current Cost: 3
+Next Cost: 5
+Temperature: 9.5
+Acceptance Probability: 0.8102
+
+Iteration: 3
+Current Cost: 5
+Next Cost: 6
+Temperature: 9.025
+Acceptance Probability: 0.8951
+
+Iteration: 4
+Current Cost: 6
+Next Cost: 6
+Temperature: 8.5738
+
+Iteration: 5
+Current Cost: 6
+Next Cost: 7
+Temperature: 8.1451
+Acceptance Probability: 0.8845
+
+Iteration: 6
+Current Cost: 7
+Next Cost: 10
+Temperature: 7.7378
+Acceptance Probability: 0.6786
+
+Iteration: 7
+Current Cost: 10
+Next Cost: 11
+Temperature: 7.3509
+Acceptance Probability: 0.8728
+
+Iteration: 8
+Current Cost: 11
+Next Cost: 13
+Temperature: 6.9834
+Acceptance Probability: 0.751
+
+Iteration: 9
+Current Cost: 13
+Next Cost: 10
+Temperature: 6.6342
+
+Iteration: 10
+Current Cost: 10
+Next Cost: 10
+Temperature: 6.3025
+
+Iteration: 11
+Current Cost: 10
+Next Cost: 9
+Temperature: 5.9874
+
+Iteration: 12
+Current Cost: 9
+Next Cost: 11
+Temperature: 5.688
+Acceptance Probability: 0.7035
+
+Iteration: 13
+Current Cost: 11
+Next Cost: 8
+Temperature: 5.4036
+
+Iteration: 14
+Current Cost: 8
+Next Cost: 8
+Temperature: 5.1334
+
+Iteration: 15
+Current Cost: 8
+Next Cost: 8
+Temperature: 4.8767
+
+Iteration: 16
+Current Cost: 8
+Next Cost: 9
+Temperature: 4.6329
+Acceptance Probability: 0.8059
+
+Iteration: 17
+Current Cost: 9
+Next Cost: 9
+Temperature: 4.4013
+
+Iteration: 18
+Current Cost: 9
+Next Cost: 9
+Temperature: 4.1812
+
+Iteration: 19
+Current Cost: 9
+Next Cost: 9
+Temperature: 3.9721
+
+Iteration: 20
+Current Cost: 9
+Next Cost: 8
+Temperature: 3.7735
+
+Iteration: 21
+Current Cost: 8
+Next Cost: 7
+Temperature: 3.5849
+
+Iteration: 22
+Current Cost: 7
+Next Cost: 7
+Temperature: 3.4056
+
+Iteration: 23
+Current Cost: 7
+Next Cost: 6
+Temperature: 3.2353
+
+Iteration: 24
+Current Cost: 6
+Next Cost: 5
+Temperature: 3.0736
+
+Iteration: 25
+Current Cost: 5
+Next Cost: 3
+Temperature: 2.9199
+
+Iteration: 26
+Current Cost: 3
+Next Cost: 5
+Temperature: 2.7739
+Acceptance Probability: 0.4863
+
+Iteration: 27
+Current Cost: 3
+Next Cost: 6
+Temperature: 2.6352
+Acceptance Probability: 0.3203
+
+Iteration: 28
+Current Cost: 3
+Next Cost: 4
+Temperature: 2.5034
+Acceptance Probability: 0.6707
+
+Iteration: 29
+Current Cost: 4
+Next Cost: 5
+Temperature: 2.3783
+Acceptance Probability: 0.6567
+
+Iteration: 30
+Current Cost: 4
+Next Cost: 5
+Temperature: 2.2594
+Acceptance Probability: 0.6424
+
+Iteration: 31
+Current Cost: 5
+Next Cost: 5
+Temperature: 2.1464
+
+Iteration: 32
+Current Cost: 5
+Next Cost: 6
+Temperature: 2.0391
+Acceptance Probability: 0.6124
+
+Iteration: 33
+Current Cost: 6
+Next Cost: 7
+Temperature: 1.9371
+Acceptance Probability: 0.5968
+
+Iteration: 34
+Current Cost: 7
+Next Cost: 8
+Temperature: 1.8403
+Acceptance Probability: 0.5808
+
+Iteration: 35
+Current Cost: 7
+Next Cost: 7
+Temperature: 1.7482
+
+Iteration: 36
+Current Cost: 7
+Next Cost: 8
+Temperature: 1.6608
+Acceptance Probability: 0.5477
+
+Iteration: 37
+Current Cost: 8
+Next Cost: 8
+Temperature: 1.5778
+
+Iteration: 38
+Current Cost: 8
+Next Cost: 10
+Temperature: 1.4989
+Acceptance Probability: 0.2633
+
+Iteration: 39
+Current Cost: 10
+Next Cost: 10
+Temperature: 1.424
+
+Iteration: 40
+Current Cost: 10
+Next Cost: 11
+Temperature: 1.3528
+Acceptance Probability: 0.4775
+
+Iteration: 41
+Current Cost: 11
+Next Cost: 10
+Temperature: 1.2851
+
+Iteration: 42
+Current Cost: 10
+Next Cost: 8
+Temperature: 1.2209
+
+Iteration: 43
+Current Cost: 8
+Next Cost: 11
+Temperature: 1.1598
+Acceptance Probability: 0.0753
+
+Iteration: 44
+Current Cost: 8
+Next Cost: 8
+Temperature: 1.1018
+
+Iteration: 45
+Current Cost: 8
+Next Cost: 7
+Temperature: 1.0467
+
+Iteration: 46
+Current Cost: 7
+Next Cost: 6
+Temperature: 0.9944
+
+Iteration: 47
+Current Cost: 6
+Next Cost: 7
+Temperature: 0.9447
+Acceptance Probability: 0.347
+
+Iteration: 48
+Current Cost: 7
+Next Cost: 6
+Temperature: 0.8974
+
+Iteration: 49
+Current Cost: 6
+Next Cost: 5
+Temperature: 0.8526
+
+Iteration: 50
+Current Cost: 5
+Next Cost: 5
+Temperature: 0.8099
+
+Iteration: 51
+Current Cost: 5
+Next Cost: 5
+Temperature: 0.7694
+
+Iteration: 52
+Current Cost: 5
+Next Cost: 2
+Temperature: 0.731
+
+Iteration: 53
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.6944
+Acceptance Probability: 0.0561
+
+Iteration: 54
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.6597
+Acceptance Probability: 0.0482
+
+Iteration: 55
+Current Cost: 4
+Next Cost: 5
+Temperature: 0.6267
+Acceptance Probability: 0.2028
+
+Iteration: 56
+Current Cost: 4
+Next Cost: 5
+Temperature: 0.5954
+Acceptance Probability: 0.1865
+
+Iteration: 57
+Current Cost: 4
+Next Cost: 5
+Temperature: 0.5656
+Acceptance Probability: 0.1707
+
+Iteration: 58
+Current Cost: 4
+Next Cost: 7
+Temperature: 0.5373
+Acceptance Probability: 0.0038
+
+Iteration: 59
+Current Cost: 4
+Next Cost: 5
+Temperature: 0.5105
+Acceptance Probability: 0.141
+
+Iteration: 60
+Current Cost: 5
+Next Cost: 7
+Temperature: 0.4849
+Acceptance Probability: 0.0162
+
+Iteration: 61
+Current Cost: 5
+Next Cost: 6
+Temperature: 0.4607
+Acceptance Probability: 0.1141
+
+Iteration: 62
+Current Cost: 6
+Next Cost: 8
+Temperature: 0.4377
+Acceptance Probability: 0.0104
+
+Iteration: 63
+Current Cost: 6
+Next Cost: 8
+Temperature: 0.4158
+Acceptance Probability: 0.0081
+
+Iteration: 64
+Current Cost: 6
+Next Cost: 5
+Temperature: 0.395
+
+Iteration: 65
+Current Cost: 5
+Next Cost: 7
+Temperature: 0.3752
+Acceptance Probability: 0.0048
+
+Iteration: 66
+Current Cost: 5
+Next Cost: 6
+Temperature: 0.3565
+Acceptance Probability: 0.0605
+
+Iteration: 67
+Current Cost: 5
+Next Cost: 4
+Temperature: 0.3387
+
+Iteration: 68
+Current Cost: 4
+Next Cost: 5
+Temperature: 0.3217
+Acceptance Probability: 0.0447
+
+Iteration: 69
+Current Cost: 4
+Next Cost: 6
+Temperature: 0.3056
+Acceptance Probability: 0.0014
+
+Iteration: 70
+Current Cost: 4
+Next Cost: 6
+Temperature: 0.2904
+Acceptance Probability: 0.001
+
+Iteration: 71
+Current Cost: 4
+Next Cost: 6
+Temperature: 0.2758
+Acceptance Probability: 0.0007
+
+Iteration: 72
+Current Cost: 4
+Next Cost: 6
+Temperature: 0.262
+Acceptance Probability: 0.0005
+
+Iteration: 73
+Current Cost: 4
+Next Cost: 6
+Temperature: 0.2489
+Acceptance Probability: 0.0003
+
+Iteration: 74
+Current Cost: 4
+Next Cost: 7
+Temperature: 0.2365
+Acceptance Probability: 0.0
+
+Iteration: 75
+Current Cost: 4
+Next Cost: 7
+Temperature: 0.2247
+Acceptance Probability: 0.0
+
+Iteration: 76
+Current Cost: 4
+Next Cost: 3
+Temperature: 0.2134
+
+Iteration: 77
+Current Cost: 3
+Next Cost: 4
+Temperature: 0.2028
+Acceptance Probability: 0.0072
+
+Iteration: 78
+Current Cost: 3
+Next Cost: 5
+Temperature: 0.1926
+Acceptance Probability: 0.0
+
+Iteration: 79
+Current Cost: 3
+Next Cost: 6
+Temperature: 0.183
+Acceptance Probability: 0.0
+
+Iteration: 80
+Current Cost: 3
+Next Cost: 3
+Temperature: 0.1738
+
+Iteration: 81
+Current Cost: 3
+Next Cost: 5
+Temperature: 0.1652
+Acceptance Probability: 0.0
+
+Iteration: 82
+Current Cost: 3
+Next Cost: 3
+Temperature: 0.1569
+
+Iteration: 83
+Current Cost: 3
+Next Cost: 6
+Temperature: 0.1491
+Acceptance Probability: 0.0
+
+Iteration: 84
+Current Cost: 3
+Next Cost: 4
+Temperature: 0.1416
+Acceptance Probability: 0.0009
+
+Iteration: 85
+Current Cost: 3
+Next Cost: 4
+Temperature: 0.1345
+Acceptance Probability: 0.0006
+
+Iteration: 86
+Current Cost: 3
+Next Cost: 4
+Temperature: 0.1278
+Acceptance Probability: 0.0004
+
+Iteration: 87
+Current Cost: 3
+Next Cost: 3
+Temperature: 0.1214
+
+Iteration: 88
+Current Cost: 3
+Next Cost: 3
+Temperature: 0.1153
+
+Iteration: 89
+Current Cost: 3
+Next Cost: 3
+Temperature: 0.1096
+
+Iteration: 90
+Current Cost: 3
+Next Cost: 6
+Temperature: 0.1041
+Acceptance Probability: 0.0
+
+Iteration: 91
+Current Cost: 3
+Next Cost: 4
+Temperature: 0.0989
+Acceptance Probability: 0.0
+
+Iteration: 92
+Current Cost: 3
+Next Cost: 5
+Temperature: 0.0939
+Acceptance Probability: 0.0
+
+Iteration: 93
+Current Cost: 3
+Next Cost: 6
+Temperature: 0.0892
+Acceptance Probability: 0.0
+
+Iteration: 94
+Current Cost: 3
+Next Cost: 4
+Temperature: 0.0848
+Acceptance Probability: 0.0
+
+Iteration: 95
+Current Cost: 3
+Next Cost: 7
+Temperature: 0.0805
+Acceptance Probability: 0.0
+
+Iteration: 96
+Current Cost: 3
+Next Cost: 4
+Temperature: 0.0765
+Acceptance Probability: 0.0
+
+Iteration: 97
+Current Cost: 3
+Next Cost: 6
+Temperature: 0.0727
+Acceptance Probability: 0.0
+
+Iteration: 98
+Current Cost: 3
+Next Cost: 5
+Temperature: 0.0691
+Acceptance Probability: 0.0
+
+Iteration: 99
+Current Cost: 3
+Next Cost: 4
+Temperature: 0.0656
+Acceptance Probability: 0.0
+
+Iteration: 100
+Current Cost: 3
+Next Cost: 5
+Temperature: 0.0623
+Acceptance Probability: 0.0
+
+Iteration: 101
+Current Cost: 3
+Next Cost: 2
+Temperature: 0.0592
+
+Iteration: 102
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0562
+
+Iteration: 103
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0534
+Acceptance Probability: 0.0
+
+Iteration: 104
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0508
+Acceptance Probability: 0.0
+
+Iteration: 105
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0482
+Acceptance Probability: 0.0
+
+Iteration: 106
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0458
+Acceptance Probability: 0.0
+
+Iteration: 107
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0435
+Acceptance Probability: 0.0
+
+Iteration: 108
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0413
+Acceptance Probability: 0.0
+
+Iteration: 109
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0393
+Acceptance Probability: 0.0
+
+Iteration: 110
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0373
+
+Iteration: 111
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0354
+Acceptance Probability: 0.0
+
+Iteration: 112
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0337
+Acceptance Probability: 0.0
+
+Iteration: 113
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.032
+Acceptance Probability: 0.0
+
+Iteration: 114
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0304
+Acceptance Probability: 0.0
+
+Iteration: 115
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0289
+Acceptance Probability: 0.0
+
+Iteration: 116
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0274
+Acceptance Probability: 0.0
+
+Iteration: 117
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0261
+Acceptance Probability: 0.0
+
+Iteration: 118
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0248
+Acceptance Probability: 0.0
+
+Iteration: 119
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0235
+Acceptance Probability: 0.0
+
+Iteration: 120
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0223
+Acceptance Probability: 0.0
+
+Iteration: 121
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0212
+Acceptance Probability: 0.0
+
+Iteration: 122
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0202
+Acceptance Probability: 0.0
+
+Iteration: 123
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0192
+Acceptance Probability: 0.0
+
+Iteration: 124
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0182
+Acceptance Probability: 0.0
+
+Iteration: 125
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0173
+Acceptance Probability: 0.0
+
+Iteration: 126
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0164
+Acceptance Probability: 0.0
+
+Iteration: 127
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0156
+Acceptance Probability: 0.0
+
+Iteration: 128
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0148
+Acceptance Probability: 0.0
+
+Iteration: 129
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0141
+Acceptance Probability: 0.0
+
+Iteration: 130
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0134
+Acceptance Probability: 0.0
+
+Iteration: 131
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0127
+Acceptance Probability: 0.0
+
+Iteration: 132
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0121
+Acceptance Probability: 0.0
+
+Iteration: 133
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0115
+Acceptance Probability: 0.0
+
+Iteration: 134
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0109
+Acceptance Probability: 0.0
+
+Iteration: 135
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0104
+Acceptance Probability: 0.0
+
+Iteration: 136
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0098
+Acceptance Probability: 0.0
+
+Iteration: 137
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0093
+
+Iteration: 138
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0089
+
+Iteration: 139
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0084
+Acceptance Probability: 0.0
+
+Iteration: 140
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.008
+Acceptance Probability: 0.0
+
+Iteration: 141
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0076
+Acceptance Probability: 0.0
+
+Iteration: 142
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0072
+Acceptance Probability: 0.0
+
+Iteration: 143
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0069
+Acceptance Probability: 0.0
+
+Iteration: 144
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0065
+Acceptance Probability: 0.0
+
+Iteration: 145
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0062
+Acceptance Probability: 0.0
+
+Iteration: 146
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0059
+Acceptance Probability: 0.0
+
+Iteration: 147
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0056
+
+Iteration: 148
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0053
+Acceptance Probability: 0.0
+
+Iteration: 149
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.005
+Acceptance Probability: 0.0
+
+Iteration: 150
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0048
+Acceptance Probability: 0.0
+
+Iteration: 151
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0046
+Acceptance Probability: 0.0
+
+Iteration: 152
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0043
+Acceptance Probability: 0.0
+
+Iteration: 153
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0041
+Acceptance Probability: 0.0
+
+Iteration: 154
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0039
+Acceptance Probability: 0.0
+
+Iteration: 155
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0037
+Acceptance Probability: 0.0
+
+Iteration: 156
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0035
+Acceptance Probability: 0.0
+
+Iteration: 157
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0033
+
+Iteration: 158
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0032
+Acceptance Probability: 0.0
+
+Iteration: 159
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.003
+Acceptance Probability: 0.0
+
+Iteration: 160
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0029
+Acceptance Probability: 0.0
+
+Iteration: 161
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0027
+
+Iteration: 162
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0026
+
+Iteration: 163
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0025
+Acceptance Probability: 0.0
+
+Iteration: 164
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0023
+Acceptance Probability: 0.0
+
+Iteration: 165
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0022
+Acceptance Probability: 0.0
+
+Iteration: 166
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0021
+Acceptance Probability: 0.0
+
+Iteration: 167
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.002
+Acceptance Probability: 0.0
+
+Iteration: 168
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0019
+Acceptance Probability: 0.0
+
+Iteration: 169
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0018
+Acceptance Probability: 0.0
+
+Iteration: 170
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0017
+Acceptance Probability: 0.0
+
+Iteration: 171
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0016
+Acceptance Probability: 0.0
+
+Iteration: 172
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0016
+Acceptance Probability: 0.0
+
+Iteration: 173
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0015
+
+Iteration: 174
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0014
+Acceptance Probability: 0.0
+
+Iteration: 175
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0013
+Acceptance Probability: 0.0
+
+Iteration: 176
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0013
+
+Iteration: 177
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0012
+Acceptance Probability: 0.0
+
+Iteration: 178
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0011
+Acceptance Probability: 0.0
+
+Iteration: 179
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0011
+Acceptance Probability: 0.0
+
+Iteration: 180
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.001
+Acceptance Probability: 0.0
+
+Iteration: 181
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.001
+Acceptance Probability: 0.0
+
+Iteration: 182
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0009
+Acceptance Probability: 0.0
+
+Iteration: 183
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0009
+Acceptance Probability: 0.0
+
+Iteration: 184
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0008
+Acceptance Probability: 0.0
+
+Iteration: 185
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0008
+Acceptance Probability: 0.0
+
+Iteration: 186
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0008
+Acceptance Probability: 0.0
+
+Iteration: 187
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0007
+Acceptance Probability: 0.0
+
+Iteration: 188
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0007
+Acceptance Probability: 0.0
+
+Iteration: 189
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0006
+Acceptance Probability: 0.0
+
+Iteration: 190
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0006
+
+Iteration: 191
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0006
+Acceptance Probability: 0.0
+
+Iteration: 192
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0006
+
+Iteration: 193
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0005
+Acceptance Probability: 0.0
+
+Iteration: 194
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0005
+Acceptance Probability: 0.0
+
+Iteration: 195
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0005
+Acceptance Probability: 0.0
+
+Iteration: 196
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0005
+Acceptance Probability: 0.0
+
+Iteration: 197
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0004
+Acceptance Probability: 0.0
+
+Iteration: 198
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0004
+Acceptance Probability: 0.0
+
+Iteration: 199
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0004
+Acceptance Probability: 0.0
+
+Iteration: 200
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0004
+Acceptance Probability: 0.0
+
+Iteration: 201
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0004
+
+Iteration: 202
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0003
+
+Iteration: 203
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0003
+Acceptance Probability: 0.0
+
+Iteration: 204
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0003
+Acceptance Probability: 0.0
+
+Iteration: 205
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0003
+Acceptance Probability: 0.0
+
+Iteration: 206
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0003
+Acceptance Probability: 0.0
+
+Iteration: 207
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0003
+Acceptance Probability: 0.0
+
+Iteration: 208
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 209
+Current Cost: 2
+Next Cost: 2
+Temperature: 0.0002
+
+Iteration: 210
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 211
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 212
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 213
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 214
+Current Cost: 2
+Next Cost: 3
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 215
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 216
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 217
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0002
+Acceptance Probability: 0.0
+
+Iteration: 218
+Current Cost: 2
+Next Cost: 6
+Temperature: 0.0001
+Acceptance Probability: 0.0
+
+Iteration: 219
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0001
+Acceptance Probability: 0.0
+
+Iteration: 220
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0001
+Acceptance Probability: 0.0
+
+Iteration: 221
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0001
+Acceptance Probability: 0.0
+
+Iteration: 222
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0001
+Acceptance Probability: 0.0
+
+Iteration: 223
+Current Cost: 2
+Next Cost: 5
+Temperature: 0.0001
+Acceptance Probability: 0.0
+
+Iteration: 224
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0001
+Acceptance Probability: 0.0
+
+Iteration: 225
+Current Cost: 2
+Next Cost: 4
+Temperature: 0.0001
+Acceptance Probability: 0.0
+
+Temperature too low!
+
+Final State: [5, 2, 8, 6, 2, 3, 1, 4]
+Final Cost: 2

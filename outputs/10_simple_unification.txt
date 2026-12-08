@@ -1,0 +1,4 @@
+Expression 1: john
+Expression 2: mary
+Unification Successful!
+Substitution: {'john': 'mary'}

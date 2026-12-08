@@ -1,0 +1,8 @@
+Enter number of queens: 4
+
+Solution:
+. . Q . 
+Q . . . 
+. . . Q 
+. Q . . 
+Number of attacking pairs: 0

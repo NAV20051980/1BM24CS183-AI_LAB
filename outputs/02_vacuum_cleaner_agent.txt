@@ -1,0 +1,30 @@
+================================
+      VACUUM CLEANER AGENT
+================================
+
+Initial State:
+Room A: Dirty
+Room B: Dirty
+Vacuum position: A
+
+Current position: A
+Room A is Dirty
+Action: SUCK
+
+Current position: A
+Room A is Clean
+Action: MOVE RIGHT
+
+Current position: B
+Room B is Dirty
+Action: SUCK
+
+================================
+          FINAL STATE
+================================
+Room A: Clean
+Room B: Clean
+Vacuum position: B
+
+All rooms are clean!
+Vacuum Cleaner Agent has completed its task.
